@@ -1,0 +1,26 @@
+[
+  {
+    "model": "Lightricks/LTX-Video",
+    "type": "video",
+    "ok": true,
+    "fix": "pip install -U protobuf (7.37.1)",
+    "load_s": 3.5,
+    "peak_vram_gb": 19.36,
+    "render_s": 22.52,
+    "files": [
+      "ltx_video.mp4"
+    ]
+  },
+  {
+    "model": "THUDM/CogVideoX-5b",
+    "type": "video",
+    "ok": true,
+    "fix": "pip install -U protobuf (7.37.1)",
+    "load_s": 8.3,
+    "peak_vram_gb": 35.24,
+    "render_s": 102.74,
+    "files": [
+      "cogvideox_5b.mp4"
+    ]
+  }
+]

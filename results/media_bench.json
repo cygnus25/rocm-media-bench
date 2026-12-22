@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "timestamp": "2026-12-22T09:04:58",
+    "torch": "2.14.0+rocm10.2.0",
+    "cuda_available": true,
+    "gpu": "AMD Instinct MI300X VF",
+    "total_vram_gb": 191.7,
+    "xformers": "unavailable (ModuleNotFoundError)",
+    "sdpa_flash_enabled": true,
+    "assumed_hourly_rate_usd": 1.99
+  },
+  "results": [
+    {
+      "model": "stabilityai/stable-diffusion-xl-base-1.0",
+      "type": "image",
+      "ok": true,
+      "load_s": 8.3,
+      "peak_vram_gb": 10.02,
+      "renders": [
+        {
+          "file": "sdxl_cyber_soc_desk.png",
+          "time_s": 14.74,
+          "is_warmup": true
+        },
+        {
+          "file": "sdxl_auckland_rain.png",
+          "time_s": 2.02,
+          "is_warmup": false
+        },
+        {
+          "file": "sdxl_gpu_monolith.png",
+          "time_s": 2.02,
+          "is_warmup": false
+        }
+      ],
+      "warm_avg_s": 2.02
+    },
+    {
+      "model": "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+      "type": "video",
+      "ok": true,
+      "load_s": 15.3,
+      "peak_vram_gb": 24.11,
+      "default_vae_dtype": "torch.bfloat16",
+      "default_render_s": 27.97,
+      "bf16_vae_render_s": 11.95,
+      "torch_compile_ok": true,
+      "torch_compile_note": "succeeded (42.5s incl. compile warmup)",
+      "files": [
+        "wan21_1.3b_default.mp4",
+        "wan21_1.3b_bf16vae.mp4"
+      ]
+    },
+    {
+      "model": "Lightricks/LTX-Video",
+      "type": "video",
+      "ok": false,
+      "error": "ValueError: Error parsing line b'\\x0e' in /root/.cache/huggingface/hub/models--Lightricks--LTX-Video/snapshots/8984fa25007f376c1a299016d0957a37a2f797bb/tokenizer/spiece.model",
+      "traceback": "\"/usr/local/lib/python3.14/dist-packages/transformers/tokenization_utils_tokenizers.py\", line 225, in convert_to_native_format\n    local_kwargs = cls._convert_from_tiktoken(vocab_file, local_kwargs)\n  File \"/usr/local/lib/python3.14/dist-packages/transformers/tokenization_utils_tokenizers.py\", line 286, in _convert_from_tiktoken\n    base_vocab_size = len(TikTokenConverter.load_tiktoken_bpe(vocab_file))\n                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.14/dist-packages/transformers/convert_slow_tokenizer.py\", line 1942, in load_tiktoken_bpe\n    return load_tiktoken_bpe(tiktoken_url)\n  File \"/usr/local/lib/python3.14/dist-packages/tiktoken/load.py\", line 170, in load_tiktoken_bpe\n    raise ValueError(f\"Error parsing line {line!r} in {tiktoken_bpe_file}\") from e\nValueError: Error parsing line b'\\x0e' in /root/.cache/huggingface/hub/models--Lightricks--LTX-Video/snapshots/8984fa25007f376c1a299016d0957a37a2f797bb/tokenizer/spiece.model\n"
+    },
+    {
+      "model": "THUDM/CogVideoX-5b",
+      "type": "video",
+      "ok": false,
+      "error": "ValueError: Error parsing line b'\\x0e' in /root/.cache/huggingface/hub/models--THUDM--CogVideoX-5b/snapshots/8fc5b281006c82b82d34fd2543d2f0ebb4e7e321/tokenizer/spiece.model",
+      "traceback": "e \"/usr/local/lib/python3.14/dist-packages/transformers/tokenization_utils_tokenizers.py\", line 225, in convert_to_native_format\n    local_kwargs = cls._convert_from_tiktoken(vocab_file, local_kwargs)\n  File \"/usr/local/lib/python3.14/dist-packages/transformers/tokenization_utils_tokenizers.py\", line 286, in _convert_from_tiktoken\n    base_vocab_size = len(TikTokenConverter.load_tiktoken_bpe(vocab_file))\n                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.14/dist-packages/transformers/convert_slow_tokenizer.py\", line 1942, in load_tiktoken_bpe\n    return load_tiktoken_bpe(tiktoken_url)\n  File \"/usr/local/lib/python3.14/dist-packages/tiktoken/load.py\", line 170, in load_tiktoken_bpe\n    raise ValueError(f\"Error parsing line {line!r} in {tiktoken_bpe_file}\") from e\nValueError: Error parsing line b'\\x0e' in /root/.cache/huggingface/hub/models--THUDM--CogVideoX-5b/snapshots/8fc5b281006c82b82d34fd2543d2f0ebb4e7e321/tokenizer/spiece.model\n"
+    }
+  ]
+}
