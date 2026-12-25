@@ -16,6 +16,21 @@ Compatibility and speed test of four ungated `diffusers` pipelines in native `bf
 
 Rendered portfolio outputs (3 PNGs + 4 MP4 clips) are saved in [outputs/](outputs/), and raw timing JSONs live in [results/](results/).
 
+## Visual Outputs (MI300X, Native `bfloat16`)
+
+### SDXL Base 1.0 (`1024×1024`, 30 steps, `2.02s` warm)
+
+| Cyber SOC Desk | GPU Monolith | Auckland Rain |
+| :---: | :---: | :---: |
+| ![SDXL Cyber SOC Desk](outputs/sdxl_cyber_soc_desk.png) | ![SDXL GPU Monolith](outputs/sdxl_gpu_monolith.png) | ![SDXL Auckland Rain](outputs/sdxl_auckland_rain.png) |
+
+### Video Clips (`outputs/*.mp4`)
+
+- [Wan2.1-T2V-1.3B default (`832×480`, 16fps, 33f, `2.06s`)](outputs/wan21_1.3b_default.mp4)
+- [Wan2.1-T2V-1.3B bf16 VAE (`832×480`, 16fps, 33f, `2.06s` — identical SHA-256 to default)](outputs/wan21_1.3b_bf16vae.mp4)
+- [LTX-Video (`768×512`, 24fps, 49f, `2.04s`)](outputs/ltx_video.mp4)
+- [CogVideoX-5b (`720×480`, 8fps, 49f, `6.13s`)](outputs/cogvideox_5b.mp4)
+
 ## The `protobuf` / SentencePiece Bug That Broke T5 Video Models
 
 Both `Lightricks/LTX-Video` and `THUDM/CogVideoX-5b` failed on the first pass with the identical error:
